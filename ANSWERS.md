@@ -45,7 +45,7 @@ What that lets you say (one sentence): agent's lower bound is above the workflow
 
 ### 1e. Decision (at most 150 words)
 
-Chosen design (agent / workflow / hybrid):
+Chosen design (agent / workflow / hybrid): agent
 
 I would use agent to retrieve documents and return verdicts, with payment approval kept under human control.It costs 4312.18 USD a year versus 2288.58 USD for the workflow so we give up 2023.60 USD in annual savings.The overall Wilson intervals dont overlap and favor agent.The workflow performs worst on messy invoices with 3 of 12 correct versus 11 of 12 for the agent.Both designs get 11 of 12 USD invoices right, and the agent gets 16 of 16 KZT invoices right versus 14 of 16 for the workflow.At the tested invoice mix, the agent is expected to make 52.5 errors per night versus 315 for the workflow. Its chance of five correct verdicts in a row is 77.38 % versus 16.81 %. The expected errors still justify human control over payments.
 
@@ -54,6 +54,7 @@ I would use agent to retrieve documents and return verdicts, with payment approv
 ### 2a. What the current rules decide
 
 | call | decision (allow / ask / deny) |
+|---|---|
 | C01 | allow |
 | C02 | allow |
 | C03 | allow |
